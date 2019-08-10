@@ -6,4 +6,4 @@ Scoremaster aims to replace traditional paper-based motorcycle trials scoring sy
 * Traditional number pad for riding number entry
 * Traditional number pad for recording scores.
 * Custom 'Dab Pad' for recording marks as a rider progresses through a section
-* A dsiplay of recent scores allowing corrections to be made
+* A display of recent scores allowing corrections to be made
