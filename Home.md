@@ -1,6 +1,8 @@
 Welcome to the ScoreMonster wiki!
 
-![blah](https://android.trialmonster.uk/images/dab_pad_240.jpg)
+![](https://android.trialmonster.uk/images/dab_pad_240.jpg)
+
+![](https://android.trialmonster.uk/images/number_pad_240.jpg)
 
 Scoremaster aims to replace traditional paper-based motorcycle trials scoring systems with an Android app. Using inexpensive Android phones/tablets, the system will record, store and upload scores in real time. Planned features include:
 * Traditional number pad for riding number entry
